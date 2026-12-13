@@ -2,7 +2,7 @@ USE nba_app;
 
 -- Sample input variables for Deliverable 4 queries (Q1-Q13)
 SET @team = 'CHI', @opponent = 'DEN', @matchup_season = 2,
-    @from_date = '2025-10-01', @as_of = '2026-11-25';
+    @from_date = '2024-10-01', @as_of = '2026-11-25';
 SET @season = 2, @player = 11, @comparison_player = 24, @review_user = 3;
 SET @demo_game = 21, @demo_time = '2026-11-25 12:00:00', @away_pick = 16,
     @demo_user = 48004, @demo_prediction = 480041, @first_prediction = 480042;
